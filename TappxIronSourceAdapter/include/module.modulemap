@@ -1,0 +1,5 @@
+
+module TappxIronSourceAdapter {
+    header "TappxIronSourceAdapter.h"
+}
+
