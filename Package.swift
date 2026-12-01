@@ -14,7 +14,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/tappx-com/TappxSDK-swift-package-manager.git", from: "4.2.16"),
+        .package(url: "https://github.com/tappx-com/TappxSDK-swift-package-manager.git", from: "4.2.17"),
         .package(url: "https://github.com/ironsource-mobile/Unity-Ad-Quality-Swift-Package", exact: "9.2.1"),
         .package(url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package", exact: "9.3.0")
     ],
